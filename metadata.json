@@ -1,0 +1,6 @@
+{
+  "name": "JejakHijau.eco",
+  "description": "Kampanye gaya hidup minim sampah (zero waste), edukasi upcycling, katalog produk ramah lingkungan, dan konsultasi 1-on-1 gratis dari @jejakhijau.eco.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
